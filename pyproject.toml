@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 license = "LicenseRef-PolyForm-Noncommercial-1.0.0"
 authors = [{ name = "M.G. Network and Technology Solutions" }]
 dependencies = [
-    "mcp==2.3.0",
+    "mcp==2.4.0",
     "httpx==0.29.0",
     "pydantic-settings==2.16.4",
 ]
@@ -17,7 +17,7 @@ dev = [
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
     "respx==0.23.1",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 
 [project.scripts]
